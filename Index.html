@@ -1,0 +1,58 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <title>CSS Research and Practice</title>
+  <link rel="stylesheet" href="Style.css" />
+</head>
+<body>
+  <h1>CSS Research and Practice</h1>
+  <p>This page demonstrates several important CSS properties using explanations, code, and visual examples.</p>
+
+  <section id="box-sizing">
+    <h2>Box Sizing</h2>
+    <p>The <code>box-sizing</code> property controls how width and height are calculated.</p>
+    <pre>box-sizing: content-box;
+box-sizing: border-box;</pre>
+    <div class="box content-box">Content Box</div>
+    <div class="box border-box">Border Box</div>
+  </section>
+
+  <section id="overflow">
+    <h2>Overflow</h2>
+    <p>The <code>overflow</code> property controls what happens when content is too large for its container.</p>
+    <div class="overflow visible">Visible overflow text that goes outside the box.</div>
+    <div class="overflow hidden">Hidden overflow text that goes outside the box.</div>
+    <div class="overflow scroll">Scroll overflow text that goes outside the box.</div>
+    <div class="overflow auto">Auto overflow text that goes outside the box.</div>
+  </section>
+
+  <section id="text-overflow">
+    <h2>Text Overflow</h2>
+    <p>The <code>text-overflow</code> property controls how clipped text is displayed.</p>
+    <div class="text-overflow-example">This is a very long line of text that will not fit inside the container.</div>
+  </section>
+
+  <section id="position">
+    <h2>Position</h2>
+    <p>The <code>position</code> property controls how an element is placed in the document.</p>
+    <div class="position-container">
+      <div class="pos static">Static</div>
+      <div class="pos relative">Relative</div>
+      <div class="pos absolute">Absolute</div>
+      <div class="pos fixed">Fixed</div>
+      <div class="pos sticky">Sticky</div>
+    </div>
+  </section>
+
+  <section id="z-index">
+    <h2>Z-Index</h2>
+    <p>The <code>z-index</code> property controls which positioned elements appear on top.</p>
+    <div class="z-container">
+      <div class="z-box one">z-index 1</div>
+      <div class="z-box two">z-index 2</div>
+      <div class="z-box three">z-index 3</div>
+    </div>
+  </section>
+</body>
+</html>

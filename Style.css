@@ -1,0 +1,130 @@
+body {
+  font-family: Arial, sans-serif;
+  padding: 20px;
+}
+
+section {
+  margin-bottom: 40px;
+}
+
+/* Box Sizing */
+.box {
+  width: 200px;
+  padding: 20px;
+  border: 5px solid #333;
+  margin-bottom: 10px;
+}
+
+.content-box {
+  box-sizing: content-box;
+  background-color: #f9c2c2;
+}
+
+.border-box {
+  box-sizing: border-box;
+  background-color: #c2e0f9;
+}
+
+/* Overflow */
+.overflow {
+  width: 150px;
+  height: 60px;
+  border: 2px solid #333;
+  margin-bottom: 10px;
+}
+
+.visible { overflow: visible; }
+.hidden { overflow: hidden; }
+.scroll { overflow: scroll; }
+.auto { overflow: auto; }
+
+/* Text Overflow */
+.text-overflow-example {
+  width: 200px;
+  border: 2px solid #333;
+  white-space: nowrap;
+  overflow: hidden;
+  text-overflow: ellipsis;
+}
+
+/* Position */
+.position-container {
+  position: relative;
+  height: 200px;
+  border: 2px dashed #999;
+}
+
+.pos {
+  width: 80px;
+  height: 40px;
+  color: white;
+  text-align: center;
+  line-height: 40px;
+  margin: 5px;
+}
+
+.static {
+  position: static;
+  background-color: #7f8c8d;
+}
+
+.relative {
+  position: relative;
+  top: 10px;
+  left: 20px;
+  background-color: #2980b9;
+}
+
+.absolute {
+  position: absolute;
+  top: 10px;
+  right: 10px;
+  background-color: #27ae60;
+}
+
+.fixed {
+  position: fixed;
+  bottom: 10px;
+  right: 10px;
+  background-color: #8e44ad;
+}
+
+.sticky {
+  position: sticky;
+  top: 0;
+  background-color: #e67e22;
+}
+
+/* Z-Index */
+.z-container {
+  position: relative;
+  height: 150px;
+}
+
+.z-box {
+  width: 100px;
+  height: 100px;
+  position: absolute;
+  top: 20px;
+  left: 20px;
+  color: white;
+  text-align: center;
+  line-height: 100px;
+}
+
+.one {
+  background-color: #3498db;
+  z-index: 1;
+}
+
+.two {
+  background-color: #e74c3c;
+  left: 50px;
+  z-index: 2;
+}
+
+.three {
+  background-color: #2ecc71;
+  left: 80px;
+  z-index: 3;
+}
